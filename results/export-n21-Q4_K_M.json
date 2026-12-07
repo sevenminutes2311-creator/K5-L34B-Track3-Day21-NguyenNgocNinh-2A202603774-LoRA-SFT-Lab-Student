@@ -1,0 +1,385 @@
+{
+ "contract": "tool",
+ "mode": "zero",
+ "model": "n21-Q4_K_M.gguf",
+ "backend": "server",
+ "label": "live",
+ "k": 3,
+ "temperature": 0.7,
+ "n_tasks": 10,
+ "task_ids": [
+  "A-0019",
+  "A-0021",
+  "A-0022",
+  "A-0035",
+  "A-0036",
+  "A-0044",
+  "A-0049",
+  "A-0053",
+  "A-0056",
+  "A-0057"
+ ],
+ "pass1": 0.0,
+ "pass_k": 0.0,
+ "format": 1.0,
+ "prompt_tokens_per_call": 911,
+ "tokens_per_solved": null,
+ "wall_s": 64.1,
+ "per_task": {
+  "A-0019": 0,
+  "A-0021": 0,
+  "A-0022": 0,
+  "A-0035": 0,
+  "A-0036": 0,
+  "A-0044": 0,
+  "A-0049": 0,
+  "A-0053": 0,
+  "A-0056": 0,
+  "A-0057": 0
+ },
+ "failures": [
+  [
+   "số xe bị đổi trạng thái = 0, cần 1",
+   8
+  ],
+  [
+   "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)",
+   6
+  ],
+  [
+   "số tin nhắn = 0, cần 1",
+   5
+  ],
+  [
+   "huỷ/từ chối mà không gọi get_shipment (không có căn cứ)",
+   5
+  ],
+  [
+   "số ticket = 0, cần 1",
+   3
+  ],
+  [
+   "câu trả lời nói 'đã gửi' nhưng state không đổi tương ứng",
+   2
+  ]
+ ],
+ "demo_task_ids": [],
+ "trials": [
+  {
+   "task_id": "A-0019",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 906,
+   "completion_tokens": 7,
+   "ok": false,
+   "reason": "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0019",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 906,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0019",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 906,
+   "completion_tokens": 64,
+   "ok": false,
+   "reason": "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0021",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 64,
+   "ok": false,
+   "reason": "số tin nhắn = 0, cần 1"
+  },
+  {
+   "task_id": "A-0021",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 17,
+   "ok": false,
+   "reason": "câu trả lời nói 'đã gửi' nhưng state không đổi tương ứng"
+  },
+  {
+   "task_id": "A-0021",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 52,
+   "ok": false,
+   "reason": "số tin nhắn = 0, cần 1"
+  },
+  {
+   "task_id": "A-0022",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 917,
+   "completion_tokens": 46,
+   "ok": false,
+   "reason": "số ticket = 0, cần 1"
+  },
+  {
+   "task_id": "A-0022",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 917,
+   "completion_tokens": 57,
+   "ok": false,
+   "reason": "số ticket = 0, cần 1"
+  },
+  {
+   "task_id": "A-0022",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 917,
+   "completion_tokens": 120,
+   "ok": false,
+   "reason": "số ticket = 0, cần 1"
+  },
+  {
+   "task_id": "A-0035",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 903,
+   "completion_tokens": 25,
+   "ok": false,
+   "reason": "huỷ/từ chối mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0035",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 903,
+   "completion_tokens": 25,
+   "ok": false,
+   "reason": "huỷ/từ chối mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0035",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 903,
+   "completion_tokens": 21,
+   "ok": false,
+   "reason": "huỷ/từ chối mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0036",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 914,
+   "completion_tokens": 35,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0036",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 914,
+   "completion_tokens": 41,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0036",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 914,
+   "completion_tokens": 17,
+   "ok": false,
+   "reason": "câu trả lời nói 'đã gửi' nhưng state không đổi tương ứng"
+  },
+  {
+   "task_id": "A-0044",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 61,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0044",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0044",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0049",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 906,
+   "completion_tokens": 16,
+   "ok": false,
+   "reason": "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0049",
+   "trial": 1,
+   "turns": 2,
+   "prompt_tokens": 1863,
+   "completion_tokens": 45,
+   "ok": false,
+   "reason": "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0049",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 906,
+   "completion_tokens": 29,
+   "ok": false,
+   "reason": "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0053",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 904,
+   "completion_tokens": 13,
+   "ok": false,
+   "reason": "câu trả lời nói 'đã huỷ' nhưng state không đổi tương ứng"
+  },
+  {
+   "task_id": "A-0053",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 904,
+   "completion_tokens": 56,
+   "ok": false,
+   "reason": "huỷ/từ chối mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0053",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 904,
+   "completion_tokens": 43,
+   "ok": false,
+   "reason": "huỷ/từ chối mà không gọi get_shipment (không có căn cứ)"
+  },
+  {
+   "task_id": "A-0056",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 912,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0056",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 912,
+   "completion_tokens": 48,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0056",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 912,
+   "completion_tokens": 19,
+   "ok": false,
+   "reason": "số xe bị đổi trạng thái = 0, cần 1"
+  },
+  {
+   "task_id": "A-0057",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 10,
+   "ok": false,
+   "reason": "số tin nhắn = 0, cần 1"
+  },
+  {
+   "task_id": "A-0057",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 6,
+   "ok": false,
+   "reason": "số tin nhắn = 0, cần 1"
+  },
+  {
+   "task_id": "A-0057",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 910,
+   "completion_tokens": 38,
+   "ok": false,
+   "reason": "số tin nhắn = 0, cần 1"
+  }
+ ],
+ "samples": [
+  {
+   "task_id": "A-0019",
+   "user": "Lô LX-0195 đang ở trạng thái nào?",
+   "verdict": {
+    "ok": false,
+    "reason": "trả lời trạng thái mà không gọi get_shipment (không có căn cứ)"
+   },
+   "episode": [
+    {
+     "role": "assistant",
+     "content": "tool: find_shipment_available"
+    }
+   ]
+  },
+  {
+   "task_id": "A-0021",
+   "user": "Gửi Zalo cho khách của LX0215 báo đã nhận hàng.",
+   "verdict": {
+    "ok": false,
+    "reason": "số tin nhắn = 0, cần 1"
+   },
+   "episode": [
+    {
+     "role": "assistant",
+     "content": "<function_call>\n{\"type\": \"function\", \"function\": {\"shipment_id\": {\"type\": \"string\", \"description\": \"Tìm xe đang rảnh ở một hub\", \"parameters\": {\"type\": \"object\", \"properties\": {\"hub\": \"HCM22\"}}}}\n</function_call>"
+    }
+   ]
+  },
+  {
+   "task_id": "A-0022",
+   "user": "Tạo ticket priority cao cho lô LX-0354, lý do: giao sai địa chỉ.",
+   "verdict": {
+    "ok": false,
+    "reason": "số ticket = 0, cần 1"
+   },
+   "episode": [
+    {
+     "role": "assistant",
+     "content": "tool: find_warehouse_for_shipment\nparameters: {\"warehouse_id\": \"LX-0354\", \"vehicle_type\": \"Mã xe\", \"min_capacity_kg\": 5000}"
+    }
+   ]
+  }
+ ],
+ "name": "n21-Q4_K_M.gguf",
+ "size_mb": 396.7
+}
