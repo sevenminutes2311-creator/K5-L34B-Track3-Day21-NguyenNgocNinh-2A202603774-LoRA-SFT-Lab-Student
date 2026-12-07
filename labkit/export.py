@@ -42,6 +42,13 @@ def merge(adapter_dir: str, out_dir: str, model_id: str = "Qwen/Qwen3-0.6B") -> 
 def llama_tools() -> dict:
     """Find convert_hf_to_gguf.py, llama-quantize and llama-server; explain how to get them if missing."""
     found = {"quantize": shutil.which("llama-quantize"), "server": shutil.which("llama-server")}
+    bin_dir = ROOT / ".llama-bin"
+    if bin_dir.exists():
+        for key, stem in (("quantize", "llama-quantize"), ("server", "llama-server")):
+            if not found[key]:
+                hits = [p for p in bin_dir.rglob(f"{stem}*") if p.is_file() and p.suffix in ("", ".exe")]
+                if hits:
+                    found[key] = str(hits[0])
     src = Path(os.environ.get("LLAMA_CPP_DIR", ROOT / ".llama.cpp"))
     conv = src / "convert_hf_to_gguf.py"
     found["convert"] = str(conv) if conv.exists() else None
